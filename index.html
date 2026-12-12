@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hop-Limit (TTL) &amp; Local Proxy Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>Hop-Limit (TTL) <span>&amp; Local Proxy Portal</span></h1>
+    <p class="sub">İşletim sistemi seviyesinde hop-limit = 65 yapılandırma betikleri ve root'suz mobil proxy/PAC aracı. Her şey tarayıcıda üretilir; sunucuya veri gönderilmez.</p>
+    <div id="detected" class="badge"></div>
+    <nav id="tabs" role="tablist">
+      <button role="tab" data-os="windows">Windows</button>
+      <button role="tab" data-os="macos">macOS</button>
+      <button role="tab" data-os="linux">Linux</button>
+      <button role="tab" data-os="android">Android</button>
+      <button role="tab" data-os="ios">iOS</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="panel"></main>
+
+<div id="modal" class="modal" hidden>
+  <div class="modal-box">
+    <div class="modal-head"><strong id="modal-title"></strong>
+      <div><button id="modal-copy" class="btn">Kopyala</button> <button id="modal-close" class="btn ghost">Kapat</button></div>
+    </div>
+    <pre id="modal-code"></pre>
+  </div>
+</div>
+<div id="toast" class="toast" hidden></div>
+
+<footer class="wrap foot">
+  Betikleri çalıştırmadan önce kodu inceleyin. Değişiklikler yönetici/root yetkisi gerektirir ve ağ yöneticisi/operatör kullanım koşullarına tabidir.
+</footer>
+<script src="scripts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
